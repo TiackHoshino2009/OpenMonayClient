@@ -1,0 +1,12 @@
+{
+  "toggle.on": {
+    "sounds": [
+      "monayclient:toggle_on"
+    ]
+  },
+  "toggle.off": {
+    "sounds": [
+      "monayclient:toggle_off"
+    ]
+  }
+}
