@@ -1,6 +1,6 @@
 # MonayClient (1.21.11)
 
-random bullshit corz skid made by TuanKa (have AI to made that btw!)
+random bullshit corz skid by TuanKa (full of AI btw!)
 
 ---
 
